@@ -1,0 +1,12 @@
+2026-11-10T09:00:00Z gateway sshd[1234]: Accepted password for analyst from 192.0.2.2 port 50123 ssh2
+2026-11-10T09:00:05Z gateway sshd[1235]: Failed password for analyst from 198.51.100.1 port 50123 ssh2
+2026-11-10T09:00:10Z gateway sshd[1236]: Failed password for analyst from 198.51.100.1 port 50123 ssh2
+2026-11-10T09:00:15Z gateway sshd[1237]: Accepted password for analyst from 192.0.2.2 port 50123 ssh2
+2026-11-10T09:00:20Z gateway sshd[1238]: Failed password for analyst from 198.51.100.1 port 50123 ssh2
+2026-11-10T09:00:25Z gateway sshd[1239]: Failed password for analyst from 198.51.100.1 port 50123 ssh2
+2026-11-10T09:00:30Z gateway sshd[1240]: Accepted password for analyst from 192.0.2.2 port 50123 ssh2
+2026-11-10T09:00:35Z gateway sshd[1241]: Failed password for analyst from 198.51.100.1 port 50123 ssh2
+2026-11-10T09:00:40Z gateway sshd[1242]: Failed password for analyst from 198.51.100.1 port 50123 ssh2
+2026-11-10T09:00:45Z gateway sshd[1243]: Accepted password for analyst from 192.0.2.2 port 50123 ssh2
+2026-11-10T09:00:50Z gateway sshd[1244]: Failed password for analyst from 198.51.100.1 port 50123 ssh2
+2026-11-10T09:00:55Z gateway sshd[1245]: Failed password for analyst from 198.51.100.1 port 50123 ssh2

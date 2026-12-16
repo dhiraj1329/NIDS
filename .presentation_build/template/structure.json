@@ -1,0 +1,2158 @@
+[
+  {
+    "slide": 1,
+    "id": 4,
+    "text": "",
+    "box": [
+      0.6641786964129484,
+      0.2191765091863517,
+      1.252036307961505,
+      1.3221511373578303
+    ]
+  },
+  {
+    "slide": 1,
+    "id": 5,
+    "text": "MAULANA AZAD NATIONAL INSTITUTE OF TECHNOLOGY, BHOPAL",
+    "box": [
+      1.5050492125984252,
+      0.38575568678915134,
+      11.613431758530183,
+      1.3432688101487313
+    ]
+  },
+  {
+    "slide": 1,
+    "id": 6,
+    "text": "",
+    "box": [
+      0.0,
+      1.7290234033245844,
+      13.333333333333334,
+      0.027492344706911635
+    ]
+  },
+  {
+    "slide": 1,
+    "id": 8,
+    "text": "COMPUTER SCIENCE ENGINEERING DEPARTMENT",
+    "box": [
+      3.7250688976377955,
+      1.7788549868766403,
+      7.173389107611548,
+      0.3945100612423447
+    ]
+  },
+  {
+    "slide": 1,
+    "id": 11,
+    "text": "Presented By:\nTushar Kanti Das\nScholar No. 26212021117\nInformation Technology",
+    "box": [
+      8.355605861767279,
+      5.041082677165354,
+      4.008137576552931,
+      1.7668088363954506
+    ]
+  },
+  {
+    "slide": 1,
+    "id": 12,
+    "text": "MSGAnonymous\u000bSecure Anonymous Feedback System\n",
+    "box": [
+      2.693124453193351,
+      2.855559930008749,
+      9.237279090113736,
+      1.4809897200349955
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 3,
+    "text": "Problem statement & objectives",
+    "box": [
+      0.55,
+      0.55,
+      12.2,
+      0.85
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 4,
+    "text": "MSGAnonymous  /  True Feedback  \u2022  README-based study",
+    "box": [
+      0.55,
+      7.05,
+      11.0,
+      0.3
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 5,
+    "text": "02",
+    "box": [
+      12.0,
+      7.02,
+      0.8,
+      0.35
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 6,
+    "text": "",
+    "box": [
+      0.65,
+      1.95,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 7,
+    "text": "Privacy",
+    "box": [
+      0.77,
+      2.0299989063867017,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 8,
+    "text": "Collect honest feedback without displaying sender identity.",
+    "box": [
+      0.77,
+      2.52,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 9,
+    "text": "",
+    "box": [
+      6.7,
+      1.95,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 10,
+    "text": "Abuse prevention",
+    "box": [
+      6.82,
+      2.0299989063867017,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 11,
+    "text": "Restrict repeated or excessive submissions.",
+    "box": [
+      6.82,
+      2.52,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 12,
+    "text": "",
+    "box": [
+      0.65,
+      3.5,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 13,
+    "text": "Access control",
+    "box": [
+      0.77,
+      3.58,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 14,
+    "text": "Protect event management and private dashboards.",
+    "box": [
+      0.77,
+      4.07,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 15,
+    "text": "",
+    "box": [
+      6.7,
+      3.5,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 16,
+    "text": "Usability",
+    "box": [
+      6.82,
+      3.58,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 17,
+    "text": "Enable quick sharing through links and QR codes.",
+    "box": [
+      6.82,
+      4.07,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 18,
+    "text": "",
+    "box": [
+      0.65,
+      5.05,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 19,
+    "text": "Data integrity",
+    "box": [
+      0.77,
+      5.13,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 20,
+    "text": "Validate requests and enforce event rules.",
+    "box": [
+      0.77,
+      5.62,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 21,
+    "text": "",
+    "box": [
+      6.7,
+      5.05,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 22,
+    "text": "Scalability",
+    "box": [
+      6.82,
+      5.13,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 2,
+    "id": 23,
+    "text": "Use modular full-stack and serverless components.",
+    "box": [
+      6.82,
+      5.62,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 3,
+    "text": "Key features",
+    "box": [
+      0.55,
+      0.55,
+      12.2,
+      0.85
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 4,
+    "text": "MSGAnonymous  /  True Feedback  \u2022  README-based study",
+    "box": [
+      0.55,
+      7.05,
+      11.0,
+      0.3
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 5,
+    "text": "03",
+    "box": [
+      12.0,
+      7.02,
+      0.8,
+      0.35
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 6,
+    "text": "",
+    "box": [
+      0.65,
+      1.95,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 7,
+    "text": "Account management",
+    "box": [
+      0.77,
+      2.0299989063867017,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 8,
+    "text": "Email verification, OAuth and authenticated dashboard.",
+    "box": [
+      0.77,
+      2.52,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 9,
+    "text": "",
+    "box": [
+      6.7,
+      1.95,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 10,
+    "text": "Event management",
+    "box": [
+      6.82,
+      2.0299989063867017,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 11,
+    "text": "Create, edit, delete and automatically close events.",
+    "box": [
+      6.82,
+      2.52,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 12,
+    "text": "",
+    "box": [
+      0.65,
+      3.5,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 13,
+    "text": "Anonymous feedback",
+    "box": [
+      0.77,
+      3.58,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 14,
+    "text": "Public submission pages; no sender account required.",
+    "box": [
+      0.77,
+      4.07,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 15,
+    "text": "",
+    "box": [
+      6.7,
+      3.5,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 16,
+    "text": "Message management",
+    "box": [
+      6.82,
+      3.58,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 17,
+    "text": "Time filters, 20-per-page pagination and bulk deletion.",
+    "box": [
+      6.82,
+      4.07,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 18,
+    "text": "",
+    "box": [
+      0.65,
+      5.05,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 19,
+    "text": "Easy sharing",
+    "box": [
+      0.77,
+      5.13,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 20,
+    "text": "QR codes and public read-only message pages.",
+    "box": [
+      0.77,
+      5.62,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 21,
+    "text": "",
+    "box": [
+      6.7,
+      5.05,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 22,
+    "text": "AI assistance",
+    "box": [
+      6.82,
+      5.13,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 3,
+    "id": 23,
+    "text": "Message suggestions with daily usage restrictions.",
+    "box": [
+      6.82,
+      5.62,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 3,
+    "text": "Technology stack",
+    "box": [
+      0.55,
+      0.55,
+      12.2,
+      0.85
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 4,
+    "text": "MSGAnonymous  /  True Feedback  \u2022  README-based study",
+    "box": [
+      0.55,
+      7.05,
+      11.0,
+      0.3
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 5,
+    "text": "04",
+    "box": [
+      12.0,
+      7.02,
+      0.8,
+      0.35
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 6,
+    "text": "",
+    "box": [
+      0.65,
+      1.95,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 7,
+    "text": "Frontend",
+    "box": [
+      0.77,
+      2.0299989063867017,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 8,
+    "text": "Next.js App Router, TypeScript, Tailwind CSS",
+    "box": [
+      0.77,
+      2.52,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 9,
+    "text": "",
+    "box": [
+      6.7,
+      1.95,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 10,
+    "text": "Backend",
+    "box": [
+      6.82,
+      2.0299989063867017,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 11,
+    "text": "Next.js serverless API routes",
+    "box": [
+      6.82,
+      2.52,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 12,
+    "text": "",
+    "box": [
+      0.65,
+      3.5,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 13,
+    "text": "Database",
+    "box": [
+      0.77,
+      3.58,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 14,
+    "text": "MongoDB with Mongoose",
+    "box": [
+      0.77,
+      4.07,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 15,
+    "text": "",
+    "box": [
+      6.7,
+      3.5,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 16,
+    "text": "Authentication & email",
+    "box": [
+      6.82,
+      3.58,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 17,
+    "text": "NextAuth.js and Resend API",
+    "box": [
+      6.82,
+      4.07,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 18,
+    "text": "",
+    "box": [
+      0.65,
+      5.05,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 19,
+    "text": "Security",
+    "box": [
+      0.77,
+      5.13,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 20,
+    "text": "Zod, custom rate limiting, request fingerprinting",
+    "box": [
+      0.77,
+      5.62,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 21,
+    "text": "",
+    "box": [
+      6.7,
+      5.05,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 22,
+    "text": "AI & deployment",
+    "box": [
+      6.82,
+      5.13,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 4,
+    "id": 23,
+    "text": "AI provider API; Vercel hosting. README names Gemini and OpenAI.",
+    "box": [
+      6.82,
+      5.62,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 3,
+    "text": "System architecture",
+    "box": [
+      0.55,
+      0.55,
+      12.2,
+      0.85
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 4,
+    "text": "MSGAnonymous  /  True Feedback  \u2022  README-based study",
+    "box": [
+      0.55,
+      7.05,
+      11.0,
+      0.3
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 5,
+    "text": "05",
+    "box": [
+      12.0,
+      7.02,
+      0.8,
+      0.35
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 6,
+    "text": "Registered user",
+    "box": [
+      0.7,
+      1.85,
+      5.6,
+      0.65
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 7,
+    "text": "Anonymous sender",
+    "box": [
+      7.0,
+      1.85,
+      5.6,
+      0.65
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 8,
+    "text": "\u2193 HTTPS",
+    "box": [
+      5.9,
+      2.48,
+      1.6,
+      0.48
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 9,
+    "text": "Presentation layer  |  Next.js UI + server-rendered protected pages",
+    "box": [
+      2.1,
+      2.95,
+      9.1,
+      0.7
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 10,
+    "text": "\u2193",
+    "box": [
+      6.0,
+      3.65,
+      1.0,
+      0.4
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 11,
+    "text": "Application & security  |  API routes \u2022 validation \u2022 access checks \u2022 rate limits",
+    "box": [
+      2.1,
+      4.03,
+      9.1,
+      0.72
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 12,
+    "text": "\u2193",
+    "box": [
+      6.0,
+      4.76,
+      1.0,
+      0.4
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 13,
+    "text": "Data layer\nMongoose \u2192 MongoDB",
+    "box": [
+      0.7,
+      5.25,
+      5.7,
+      1.05
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 14,
+    "text": "Supporting services\nNextAuth.js \u2022 Resend \u2022 AI API",
+    "box": [
+      6.75,
+      5.25,
+      5.85,
+      1.05
+    ]
+  },
+  {
+    "slide": 5,
+    "id": 15,
+    "text": "Logical expansion of the repository README architecture.",
+    "box": [
+      0.7,
+      6.45,
+      12.0,
+      0.4
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 3,
+    "text": "Methodology | End-to-end workflow",
+    "box": [
+      0.55,
+      0.55,
+      12.2,
+      0.85
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 4,
+    "text": "MSGAnonymous  /  True Feedback  \u2022  README-based study",
+    "box": [
+      0.55,
+      7.05,
+      11.0,
+      0.3
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 5,
+    "text": "06",
+    "box": [
+      12.0,
+      7.02,
+      0.8,
+      0.35
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 6,
+    "text": "",
+    "box": [
+      0.7,
+      2.0,
+      3.85,
+      1.65
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 7,
+    "text": "01  Authenticate",
+    "box": [
+      0.7999989063867017,
+      2.15,
+      3.65,
+      0.5
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 8,
+    "text": "Register / verify email / sign in",
+    "box": [
+      0.7999989063867017,
+      2.75,
+      3.65,
+      0.75
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 9,
+    "text": "",
+    "box": [
+      4.85,
+      2.0,
+      3.85,
+      1.65
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 10,
+    "text": "02  Create event",
+    "box": [
+      4.95,
+      2.15,
+      3.65,
+      0.5
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 11,
+    "text": "Set response cap and expiry",
+    "box": [
+      4.95,
+      2.75,
+      3.65,
+      0.75
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 12,
+    "text": "",
+    "box": [
+      9.0,
+      2.0,
+      3.85,
+      1.65
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 13,
+    "text": "03  Share",
+    "box": [
+      9.1,
+      2.15,
+      3.65,
+      0.5
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 14,
+    "text": "Generate event link or QR code",
+    "box": [
+      9.1,
+      2.75,
+      3.65,
+      0.75
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 15,
+    "text": "",
+    "box": [
+      0.7,
+      4.15,
+      3.85,
+      1.65
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 16,
+    "text": "04  Submit",
+    "box": [
+      0.7999989063867017,
+      4.3,
+      3.65,
+      0.5
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 17,
+    "text": "Visitor enters anonymous feedback",
+    "box": [
+      0.7999989063867017,
+      4.9,
+      3.65,
+      0.75
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 18,
+    "text": "",
+    "box": [
+      4.85,
+      4.15,
+      3.85,
+      1.65
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 19,
+    "text": "05  Validate",
+    "box": [
+      4.95,
+      4.3,
+      3.65,
+      0.5
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 20,
+    "text": "Check input, event state and daily cap",
+    "box": [
+      4.95,
+      4.9,
+      3.65,
+      0.75
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 21,
+    "text": "",
+    "box": [
+      9.0,
+      4.15,
+      3.85,
+      1.65
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 22,
+    "text": "06  Manage",
+    "box": [
+      9.1,
+      4.3,
+      3.65,
+      0.5
+    ]
+  },
+  {
+    "slide": 6,
+    "id": 23,
+    "text": "Store accepted message; view in dashboard",
+    "box": [
+      9.1,
+      4.9,
+      3.65,
+      0.75
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 3,
+    "text": "Anonymous submission | Security checks",
+    "box": [
+      0.55,
+      0.55,
+      12.2,
+      0.85
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 4,
+    "text": "MSGAnonymous  /  True Feedback  \u2022  README-based study",
+    "box": [
+      0.55,
+      7.05,
+      11.0,
+      0.3
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 5,
+    "text": "07",
+    "box": [
+      12.0,
+      7.02,
+      0.8,
+      0.35
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 6,
+    "text": "Receive anonymous message",
+    "box": [
+      0.8,
+      1.9,
+      8.1,
+      0.7
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 7,
+    "text": "\u2193",
+    "box": [
+      4.5,
+      2.58,
+      0.6,
+      0.3
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 8,
+    "text": "Validate input with Zod",
+    "box": [
+      0.8,
+      2.8,
+      8.1,
+      0.7
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 9,
+    "text": "\u2193",
+    "box": [
+      4.5,
+      3.48,
+      0.6,
+      0.3
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 10,
+    "text": "Check event status, expiry and response cap",
+    "box": [
+      0.8,
+      3.7,
+      8.1,
+      0.7
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 11,
+    "text": "\u2193",
+    "box": [
+      4.5,
+      4.38,
+      0.6,
+      0.3
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 12,
+    "text": "Check fingerprint / IP daily submission limit",
+    "box": [
+      0.8,
+      4.6,
+      8.1,
+      0.7
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 13,
+    "text": "\u2193",
+    "box": [
+      4.5,
+      5.28,
+      0.6,
+      0.3
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 14,
+    "text": "PASS \u2192 Save message",
+    "box": [
+      0.8,
+      5.65,
+      3.9,
+      0.8
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 15,
+    "text": "FAIL \u2192 Reject request",
+    "box": [
+      5.0,
+      5.65,
+      3.9,
+      0.8
+    ]
+  },
+  {
+    "slide": 7,
+    "id": 16,
+    "text": "ANTI-SPAM RULE\n\nOne message per day, per event, per fingerprint/IP.\n\nNo sender login required.",
+    "box": [
+      9.25,
+      2.0,
+      3.3,
+      3.9
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 3,
+    "text": "Cybersecurity mechanisms",
+    "box": [
+      0.55,
+      0.55,
+      12.2,
+      0.85
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 4,
+    "text": "MSGAnonymous  /  True Feedback  \u2022  README-based study",
+    "box": [
+      0.55,
+      7.05,
+      11.0,
+      0.3
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 5,
+    "text": "08",
+    "box": [
+      12.0,
+      7.02,
+      0.8,
+      0.35
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 6,
+    "text": "",
+    "box": [
+      0.65,
+      1.95,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 7,
+    "text": "Authentication",
+    "box": [
+      0.77,
+      2.0299989063867017,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 8,
+    "text": "Email verification and OAuth establish account identity.",
+    "box": [
+      0.77,
+      2.52,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 9,
+    "text": "",
+    "box": [
+      6.7,
+      1.95,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 10,
+    "text": "Authorization",
+    "box": [
+      6.82,
+      2.0299989063867017,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 11,
+    "text": "Access checks protect event updates and deletion.",
+    "box": [
+      6.82,
+      2.52,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 12,
+    "text": "",
+    "box": [
+      0.65,
+      3.5,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 13,
+    "text": "Input validation",
+    "box": [
+      0.77,
+      3.58,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 14,
+    "text": "Schema checks reject malformed data.",
+    "box": [
+      0.77,
+      4.07,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 15,
+    "text": "",
+    "box": [
+      6.7,
+      3.5,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 16,
+    "text": "Rate limiting",
+    "box": [
+      6.82,
+      3.58,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 17,
+    "text": "Daily message and AI usage restrictions reduce abuse.",
+    "box": [
+      6.82,
+      4.07,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 18,
+    "text": "",
+    "box": [
+      0.65,
+      5.05,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 19,
+    "text": "Privacy",
+    "box": [
+      0.77,
+      5.13,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 20,
+    "text": "Sender identity is not shown to the event owner.",
+    "box": [
+      0.77,
+      5.62,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 21,
+    "text": "",
+    "box": [
+      6.7,
+      5.05,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 22,
+    "text": "Transport security",
+    "box": [
+      6.82,
+      5.13,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 8,
+    "id": 23,
+    "text": "HTTPS protects data in transit; not end-to-end encryption.",
+    "box": [
+      6.82,
+      5.62,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 9,
+    "id": 3,
+    "text": "Database & application modules",
+    "box": [
+      0.55,
+      0.55,
+      12.2,
+      0.85
+    ]
+  },
+  {
+    "slide": 9,
+    "id": 4,
+    "text": "MSGAnonymous  /  True Feedback  \u2022  README-based study",
+    "box": [
+      0.55,
+      7.05,
+      11.0,
+      0.3
+    ]
+  },
+  {
+    "slide": 9,
+    "id": 5,
+    "text": "09",
+    "box": [
+      12.0,
+      7.02,
+      0.8,
+      0.35
+    ]
+  },
+  {
+    "slide": 9,
+    "id": 6,
+    "text": "USER\nAccount and verification details",
+    "box": [
+      0.7,
+      2.0,
+      3.8,
+      1.65
+    ]
+  },
+  {
+    "slide": 9,
+    "id": 7,
+    "text": "EVENT\nOwner, status, expiry and response cap",
+    "box": [
+      4.9,
+      2.0,
+      3.8,
+      1.65
+    ]
+  },
+  {
+    "slide": 9,
+    "id": 8,
+    "text": "MESSAGE\nEvent reference, content and submission time",
+    "box": [
+      9.1,
+      2.0,
+      3.8,
+      1.65
+    ]
+  },
+  {
+    "slide": 9,
+    "id": 9,
+    "text": "\u2192",
+    "box": [
+      4.349998906386702,
+      2.55,
+      0.65,
+      0.5
+    ]
+  },
+  {
+    "slide": 9,
+    "id": 10,
+    "text": "\u2192",
+    "box": [
+      8.55,
+      2.55,
+      0.65,
+      0.5
+    ]
+  },
+  {
+    "slide": 9,
+    "id": 11,
+    "text": "Supporting modules\nAuthentication \u2022 Event management \u2022 Messaging \u2022 Anti-spam \u2022 AI suggestions",
+    "box": [
+      0.8,
+      4.099998906386702,
+      12.0,
+      1.7
+    ]
+  },
+  {
+    "slide": 9,
+    "id": 12,
+    "text": "Conceptual data model; exact MongoDB schema not verified.",
+    "box": [
+      0.8,
+      6.2,
+      12.0,
+      0.5
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 3,
+    "text": "CIA triad & demonstration scenarios",
+    "box": [
+      0.55,
+      0.55,
+      12.2,
+      0.85
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 4,
+    "text": "MSGAnonymous  /  True Feedback  \u2022  README-based study",
+    "box": [
+      0.55,
+      7.05,
+      11.0,
+      0.3
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 5,
+    "text": "10",
+    "box": [
+      12.0,
+      7.02,
+      0.8,
+      0.35
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 6,
+    "text": "",
+    "box": [
+      0.65,
+      1.95,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 7,
+    "text": "Confidentiality",
+    "box": [
+      0.77,
+      2.0299989063867017,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 8,
+    "text": "Protected dashboard and sender privacy.",
+    "box": [
+      0.77,
+      2.52,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 9,
+    "text": "",
+    "box": [
+      6.7,
+      1.95,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 10,
+    "text": "Integrity",
+    "box": [
+      6.82,
+      2.0299989063867017,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 11,
+    "text": "Validate input and enforce event ownership.",
+    "box": [
+      6.82,
+      2.52,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 12,
+    "text": "",
+    "box": [
+      0.65,
+      3.5,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 13,
+    "text": "Availability",
+    "box": [
+      0.77,
+      3.58,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 14,
+    "text": "Limit spam and excessive API consumption.",
+    "box": [
+      0.77,
+      4.07,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 15,
+    "text": "",
+    "box": [
+      6.7,
+      3.5,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 16,
+    "text": "Demo 01",
+    "box": [
+      6.82,
+      3.58,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 17,
+    "text": "Create an event and submit a valid message.",
+    "box": [
+      6.82,
+      4.07,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 18,
+    "text": "",
+    "box": [
+      0.65,
+      5.05,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 19,
+    "text": "Demo 02",
+    "box": [
+      0.77,
+      5.13,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 20,
+    "text": "Repeat submission and check rejection.",
+    "box": [
+      0.77,
+      5.62,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 21,
+    "text": "",
+    "box": [
+      6.7,
+      5.05,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 22,
+    "text": "Demo 03",
+    "box": [
+      6.82,
+      5.13,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 10,
+    "id": 23,
+    "text": "Close an event and verify submissions are blocked.",
+    "box": [
+      6.82,
+      5.62,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 3,
+    "text": "Limitations & future scope",
+    "box": [
+      0.55,
+      0.55,
+      12.2,
+      0.85
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 4,
+    "text": "MSGAnonymous  /  True Feedback  \u2022  README-based study",
+    "box": [
+      0.55,
+      7.05,
+      11.0,
+      0.3
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 5,
+    "text": "11",
+    "box": [
+      12.0,
+      7.02,
+      0.8,
+      0.35
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 6,
+    "text": "",
+    "box": [
+      0.65,
+      1.95,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 7,
+    "text": "Encryption",
+    "box": [
+      0.77,
+      2.0299989063867017,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 8,
+    "text": "No custom message encryption; consider stronger data protection.",
+    "box": [
+      0.77,
+      2.52,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 9,
+    "text": "",
+    "box": [
+      6.7,
+      1.95,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 10,
+    "text": "Fingerprinting",
+    "box": [
+      6.82,
+      2.0299989063867017,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 11,
+    "text": "Shared or changing IPs can affect accuracy.",
+    "box": [
+      6.82,
+      2.52,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 12,
+    "text": "",
+    "box": [
+      0.65,
+      3.5,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 13,
+    "text": "Abuse mitigation",
+    "box": [
+      0.77,
+      3.58,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 14,
+    "text": "Consider CAPTCHA and distributed rate limiting.",
+    "box": [
+      0.77,
+      4.07,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 15,
+    "text": "",
+    "box": [
+      6.7,
+      3.5,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 16,
+    "text": "Account protection",
+    "box": [
+      6.82,
+      3.58,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 17,
+    "text": "Consider multi-factor authentication.",
+    "box": [
+      6.82,
+      4.07,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 18,
+    "text": "",
+    "box": [
+      0.65,
+      5.05,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 19,
+    "text": "Moderation",
+    "box": [
+      0.77,
+      5.13,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 20,
+    "text": "Consider toxicity detection and reporting.",
+    "box": [
+      0.77,
+      5.62,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 21,
+    "text": "",
+    "box": [
+      6.7,
+      5.05,
+      5.8,
+      1.35
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 22,
+    "text": "Monitoring",
+    "box": [
+      6.82,
+      5.13,
+      5.55,
+      0.45
+    ]
+  },
+  {
+    "slide": 11,
+    "id": 23,
+    "text": "Add security audit logs and alerting.",
+    "box": [
+      6.82,
+      5.62,
+      5.5,
+      0.75
+    ]
+  },
+  {
+    "slide": 12,
+    "id": 3,
+    "text": "Conclusion & references",
+    "box": [
+      0.55,
+      0.55,
+      12.2,
+      0.85
+    ]
+  },
+  {
+    "slide": 12,
+    "id": 4,
+    "text": "MSGAnonymous  /  True Feedback  \u2022  README-based study",
+    "box": [
+      0.55,
+      7.05,
+      11.0,
+      0.3
+    ]
+  },
+  {
+    "slide": 12,
+    "id": 5,
+    "text": "12",
+    "box": [
+      12.0,
+      7.02,
+      0.8,
+      0.35
+    ]
+  },
+  {
+    "slide": 12,
+    "id": 6,
+    "text": "\u2022 Demonstrates practical web application security.\n\u2022 Combines anonymous feedback with access control and anti-spam rules.\n\u2022 Modular architecture supports future security improvements.",
+    "box": [
+      0.75,
+      1.95,
+      11.8,
+      2.55
+    ]
+  },
+  {
+    "slide": 12,
+    "id": 7,
+    "text": "REFERENCE\nhttps://github.com/nihar8262/msganonymous  (README)\nhttps://msganonymous.vercel.app",
+    "box": [
+      0.75,
+      4.8,
+      11.8,
+      1.65
+    ]
+  },
+  {
+    "slide": 12,
+    "id": 8,
+    "text": "README-based analysis; source code and runtime security not independently audited.",
+    "box": [
+      0.75,
+      6.5,
+      12.0,
+      0.4
+    ]
+  }
+]

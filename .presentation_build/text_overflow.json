@@ -1,0 +1,23 @@
+[
+  {
+    "Slide": 6,
+    "Shape": "Text",
+    "Text": "SSH authentication logs",
+    "Bound": 45.6,
+    "Height": 25.2
+  },
+  {
+    "Slide": 9,
+    "Shape": "Text",
+    "Text": "No packet-rule match",
+    "Bound": 45.6,
+    "Height": 25.2
+  },
+  {
+    "Slide": 9,
+    "Shape": "Text",
+    "Text": "Unmatched traffic may still pose risk",
+    "Bound": 40.8,
+    "Height": 36.0
+  }
+]

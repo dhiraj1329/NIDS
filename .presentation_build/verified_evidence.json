@@ -1,0 +1,98 @@
+{
+  "cases": [
+    [
+      "Normal traffic",
+      "120 packets",
+      "No alert",
+      "No alert"
+    ],
+    [
+      "Port scan",
+      "23 packets",
+      "Port scan",
+      "Port scan"
+    ],
+    [
+      "SYN flood",
+      "112 packets",
+      "SYN flood",
+      "SYN flood"
+    ],
+    [
+      "DoS-like burst",
+      "226 packets",
+      "DoS-like traffic",
+      "DoS-like traffic"
+    ],
+    [
+      "Failed SSH logins",
+      "12 log records",
+      "Brute force",
+      "Brute force"
+    ]
+  ],
+  "packets": 481,
+  "logs": 12,
+  "flagged": 361,
+  "alerts": [
+    {
+      "id": "3aca229aa527415db002b69b887516e2",
+      "timestamp": "2026-11-10T09:00:23.700000+00:00",
+      "src_ip": "198.51.100.1",
+      "attack_type": "Port scan",
+      "severity": "Medium",
+      "confidence": "Heuristic",
+      "evidence": "20 distinct ports in 10s (first ports 8000, 8001, 8002, 8003, 8004, 8005)",
+      "rule": ">= 20 distinct ports per source / 10s",
+      "recommendation": "Check asset inventory and approved discovery schedules."
+    },
+    {
+      "id": "aafbf019285b429da9328ecc159a4572",
+      "timestamp": "2026-11-10T09:00:35+00:00",
+      "src_ip": "198.51.100.1",
+      "attack_type": "Brute force",
+      "severity": "High",
+      "confidence": "Heuristic",
+      "evidence": "5 failed logins in 60s",
+      "rule": ">= 5 failed logins per source / 60s",
+      "recommendation": "Review account activity, successful logins and MFA coverage."
+    },
+    {
+      "id": "eb2aceda2aff459fb1cc62bc5019d835",
+      "timestamp": "2026-11-10T09:00:35+00:00",
+      "src_ip": "198.51.100.1",
+      "attack_type": "Suspicious IP",
+      "severity": "High",
+      "confidence": "Heuristic",
+      "evidence": "2 primary alerts in 300s (Port scan, Brute force)",
+      "rule": ">= 2 primary alerts per source / 300s",
+      "recommendation": "Correlate host logs and check for shared NAT addresses."
+    },
+    {
+      "id": "1e80e90690c34b05987f8b3321082112",
+      "timestamp": "2026-11-10T09:00:57.673000+00:00",
+      "src_ip": "198.51.100.2",
+      "attack_type": "SYN flood",
+      "severity": "High",
+      "confidence": "Heuristic",
+      "evidence": "100 SYN without ACK in 5s",
+      "rule": ">= 100 SYN without ACK per source / 5s",
+      "recommendation": "Review handshake completion and service health."
+    },
+    {
+      "id": "08065484340646fc8017086f81540c51",
+      "timestamp": "2026-11-10T09:01:32.597000+00:00",
+      "src_ip": "198.51.100.3",
+      "attack_type": "DoS-like traffic",
+      "severity": "Critical",
+      "confidence": "Heuristic",
+      "evidence": "200 packets in 1s",
+      "rule": ">= 200 packets per source / 1s",
+      "recommendation": "Compare baseline throughput and verify service impact."
+    }
+  ],
+  "database_counts": {
+    "scans": 11,
+    "alerts": 0
+  }
+}

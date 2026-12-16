@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.sqlite*
+reports/*
+!reports/.gitkeep
+
+models/

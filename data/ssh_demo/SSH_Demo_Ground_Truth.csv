@@ -1,0 +1,130 @@
+log_line,timestamp,scenario,src_ip,result,method
+1,2026-12-15T09:00:00+00:00,Successful authentication,192.0.2.10,Accepted,password
+2,2026-12-15T09:00:00+00:00,Below threshold,192.0.2.30,Failed,password
+3,2026-12-15T09:00:00+00:00,Sustained brute-force pattern,198.51.100.10,Failed,password
+4,2026-12-15T09:00:00+00:00,Slow failures,198.51.100.20,Failed,password
+5,2026-12-15T09:00:00+00:00,Inclusive 60-second boundary,198.51.100.30,Failed,password
+6,2026-12-15T09:00:00+00:00,Outside 60-second boundary,198.51.100.40,Failed,password
+7,2026-12-15T09:00:00+00:00,Repeated bursts and correlation,203.0.113.10,Failed,password
+8,2026-12-15T09:00:05+00:00,Sustained brute-force pattern,198.51.100.10,Failed,password
+9,2026-12-15T09:00:05+00:00,Repeated bursts and correlation,203.0.113.10,Failed,password
+10,2026-12-15T09:00:10+00:00,Successful authentication,192.0.2.11,Accepted,publickey
+11,2026-12-15T09:00:10+00:00,Below threshold,192.0.2.30,Failed,password
+12,2026-12-15T09:00:10+00:00,Sustained brute-force pattern,198.51.100.10,Failed,password
+13,2026-12-15T09:00:10+00:00,Repeated bursts and correlation,203.0.113.10,Failed,password
+14,2026-12-15T09:00:15+00:00,Sustained brute-force pattern,198.51.100.10,Failed,password
+15,2026-12-15T09:00:15+00:00,Inclusive 60-second boundary,198.51.100.30,Failed,password
+16,2026-12-15T09:00:15+00:00,Outside 60-second boundary,198.51.100.40,Failed,password
+17,2026-12-15T09:00:15+00:00,Repeated bursts and correlation,203.0.113.10,Failed,password
+18,2026-12-15T09:00:20+00:00,Successful authentication,192.0.2.12,Accepted,password
+19,2026-12-15T09:00:20+00:00,Below threshold,192.0.2.30,Failed,password
+20,2026-12-15T09:00:20+00:00,Sustained brute-force pattern,198.51.100.10,Failed,password
+21,2026-12-15T09:00:20+00:00,Repeated bursts and correlation,203.0.113.10,Failed,password
+22,2026-12-15T09:00:25+00:00,Sustained brute-force pattern,198.51.100.10,Failed,password
+23,2026-12-15T09:00:30+00:00,Successful authentication,192.0.2.13,Accepted,publickey
+24,2026-12-15T09:00:30+00:00,Below threshold,192.0.2.30,Failed,password
+25,2026-12-15T09:00:30+00:00,Sustained brute-force pattern,198.51.100.10,Failed,password
+26,2026-12-15T09:00:30+00:00,Slow failures,198.51.100.20,Failed,password
+27,2026-12-15T09:00:30+00:00,Inclusive 60-second boundary,198.51.100.30,Failed,password
+28,2026-12-15T09:00:30+00:00,Outside 60-second boundary,198.51.100.40,Failed,password
+29,2026-12-15T09:00:35+00:00,Sustained brute-force pattern,198.51.100.10,Failed,password
+30,2026-12-15T09:00:40+00:00,Successful authentication,192.0.2.14,Accepted,password
+31,2026-12-15T09:00:40+00:00,Sustained brute-force pattern,198.51.100.10,Failed,password
+32,2026-12-15T09:00:45+00:00,Sustained brute-force pattern,198.51.100.10,Failed,password
+33,2026-12-15T09:00:45+00:00,Inclusive 60-second boundary,198.51.100.30,Failed,password
+34,2026-12-15T09:00:45+00:00,Outside 60-second boundary,198.51.100.40,Failed,password
+35,2026-12-15T09:00:50+00:00,Successful authentication,192.0.2.15,Accepted,publickey
+36,2026-12-15T09:00:50+00:00,Sustained brute-force pattern,198.51.100.10,Failed,password
+37,2026-12-15T09:00:55+00:00,Sustained brute-force pattern,198.51.100.10,Failed,password
+38,2026-12-15T09:01:00+00:00,Successful authentication,192.0.2.16,Accepted,password
+39,2026-12-15T09:01:00+00:00,Slow failures,198.51.100.20,Failed,password
+40,2026-12-15T09:01:00+00:00,Inclusive 60-second boundary,198.51.100.30,Failed,password
+41,2026-12-15T09:01:00.001000+00:00,Outside 60-second boundary,198.51.100.40,Failed,password
+42,2026-12-15T09:01:10+00:00,Successful authentication,192.0.2.17,Accepted,publickey
+43,2026-12-15T09:01:20+00:00,Successful authentication,192.0.2.10,Accepted,password
+44,2026-12-15T09:01:30+00:00,Successful authentication,192.0.2.11,Accepted,publickey
+45,2026-12-15T09:01:30+00:00,Slow failures,198.51.100.20,Failed,password
+46,2026-12-15T09:01:30+00:00,Repeated bursts and correlation,203.0.113.10,Failed,password
+47,2026-12-15T09:01:35+00:00,Repeated bursts and correlation,203.0.113.10,Failed,password
+48,2026-12-15T09:01:40+00:00,Successful authentication,192.0.2.12,Accepted,password
+49,2026-12-15T09:01:40+00:00,Repeated bursts and correlation,203.0.113.10,Failed,password
+50,2026-12-15T09:01:45+00:00,Repeated bursts and correlation,203.0.113.10,Failed,password
+51,2026-12-15T09:01:50+00:00,Successful authentication,192.0.2.13,Accepted,publickey
+52,2026-12-15T09:01:50+00:00,Repeated bursts and correlation,203.0.113.10,Failed,password
+53,2026-12-15T09:02:00+00:00,Successful authentication,192.0.2.14,Accepted,password
+54,2026-12-15T09:02:00+00:00,Slow failures,198.51.100.20,Failed,password
+55,2026-12-15T09:02:10+00:00,Successful authentication,192.0.2.15,Accepted,publickey
+56,2026-12-15T09:02:20+00:00,Successful authentication,192.0.2.16,Accepted,password
+57,2026-12-15T09:02:30+00:00,Successful authentication,192.0.2.17,Accepted,publickey
+58,2026-12-15T09:02:30+00:00,Slow failures,198.51.100.20,Failed,password
+59,2026-12-15T09:02:40+00:00,Successful authentication,192.0.2.10,Accepted,password
+60,2026-12-15T09:02:50+00:00,Successful authentication,192.0.2.11,Accepted,publickey
+61,2026-12-15T09:03:00+00:00,Successful authentication,192.0.2.12,Accepted,password
+62,2026-12-15T09:03:00+00:00,Slow failures,198.51.100.20,Failed,password
+63,2026-12-15T09:03:10+00:00,Successful authentication,192.0.2.13,Accepted,publickey
+64,2026-12-15T09:03:20+00:00,Successful authentication,192.0.2.14,Accepted,password
+65,2026-12-15T09:03:20+00:00,IPv6 public-key failures,2001:db8::50,Failed,publickey
+66,2026-12-15T09:03:25+00:00,IPv6 public-key failures,2001:db8::50,Failed,publickey
+67,2026-12-15T09:03:30+00:00,Successful authentication,192.0.2.15,Accepted,publickey
+68,2026-12-15T09:03:30+00:00,Slow failures,198.51.100.20,Failed,password
+69,2026-12-15T09:03:30+00:00,IPv6 public-key failures,2001:db8::50,Failed,publickey
+70,2026-12-15T09:03:35+00:00,IPv6 public-key failures,2001:db8::50,Failed,publickey
+71,2026-12-15T09:03:40+00:00,Successful authentication,192.0.2.16,Accepted,password
+72,2026-12-15T09:03:40+00:00,IPv6 public-key failures,2001:db8::50,Failed,publickey
+73,2026-12-15T09:03:50+00:00,Successful authentication,192.0.2.17,Accepted,publickey
+74,2026-12-15T09:04:00+00:00,Successful authentication,192.0.2.10,Accepted,password
+75,2026-12-15T09:04:10+00:00,Successful authentication,192.0.2.11,Accepted,publickey
+76,2026-12-15T09:04:20+00:00,Successful authentication,192.0.2.12,Accepted,password
+77,2026-12-15T09:04:30+00:00,Successful authentication,192.0.2.13,Accepted,publickey
+78,2026-12-15T09:04:40+00:00,Successful authentication,192.0.2.14,Accepted,password
+79,2026-12-15T09:04:50+00:00,Successful authentication,192.0.2.15,Accepted,publickey
+80,2026-12-15T09:05:00+00:00,Successful authentication,192.0.2.16,Accepted,password
+81,2026-12-15T09:05:10+00:00,Successful authentication,192.0.2.17,Accepted,publickey
+82,2026-12-15T09:05:20+00:00,Successful authentication,192.0.2.10,Accepted,password
+83,2026-12-15T09:05:30+00:00,Successful authentication,192.0.2.11,Accepted,publickey
+84,2026-12-15T09:05:40+00:00,Successful authentication,192.0.2.12,Accepted,password
+85,2026-12-15T09:05:50+00:00,Successful authentication,192.0.2.13,Accepted,publickey
+86,2026-12-15T09:06:00+00:00,Successful authentication,192.0.2.14,Accepted,password
+87,2026-12-15T09:06:10+00:00,Successful authentication,192.0.2.15,Accepted,publickey
+88,2026-12-15T09:06:20+00:00,Successful authentication,192.0.2.16,Accepted,password
+89,2026-12-15T09:06:30+00:00,Successful authentication,192.0.2.17,Accepted,publickey
+90,2026-12-15T09:06:40+00:00,Successful authentication,192.0.2.10,Accepted,password
+91,2026-12-15T09:06:50+00:00,Successful authentication,192.0.2.11,Accepted,publickey
+92,2026-12-15T09:07:00+00:00,Successful authentication,192.0.2.12,Accepted,password
+93,2026-12-15T09:07:10+00:00,Successful authentication,192.0.2.13,Accepted,publickey
+94,2026-12-15T09:07:20+00:00,Successful authentication,192.0.2.14,Accepted,password
+95,2026-12-15T09:07:30+00:00,Successful authentication,192.0.2.15,Accepted,publickey
+96,2026-12-15T09:07:40+00:00,Successful authentication,192.0.2.16,Accepted,password
+97,2026-12-15T09:07:50+00:00,Successful authentication,192.0.2.17,Accepted,publickey
+98,2026-12-15T09:08:00+00:00,Successful authentication,192.0.2.10,Accepted,password
+99,2026-12-15T09:08:10+00:00,Successful authentication,192.0.2.11,Accepted,publickey
+100,2026-12-15T09:08:20+00:00,Successful authentication,192.0.2.12,Accepted,password
+101,2026-12-15T09:08:30+00:00,Successful authentication,192.0.2.13,Accepted,publickey
+102,2026-12-15T09:08:40+00:00,Successful authentication,192.0.2.14,Accepted,password
+103,2026-12-15T09:08:50+00:00,Successful authentication,192.0.2.15,Accepted,publickey
+104,2026-12-15T09:09:00+00:00,Successful authentication,192.0.2.16,Accepted,password
+105,2026-12-15T09:09:10+00:00,Successful authentication,192.0.2.17,Accepted,publickey
+106,2026-12-15T09:09:20+00:00,Successful authentication,192.0.2.10,Accepted,password
+107,2026-12-15T09:09:30+00:00,Successful authentication,192.0.2.11,Accepted,publickey
+108,2026-12-15T09:09:40+00:00,Successful authentication,192.0.2.12,Accepted,password
+109,2026-12-15T09:09:50+00:00,Successful authentication,192.0.2.13,Accepted,publickey
+110,2026-12-15T09:10:00+00:00,Successful authentication,192.0.2.14,Accepted,password
+111,2026-12-15T09:10:10+00:00,Successful authentication,192.0.2.15,Accepted,publickey
+112,2026-12-15T09:10:20+00:00,Successful authentication,192.0.2.16,Accepted,password
+113,2026-12-15T09:10:30+00:00,Successful authentication,192.0.2.17,Accepted,publickey
+114,2026-12-15T09:10:40+00:00,Successful authentication,192.0.2.10,Accepted,password
+115,2026-12-15T09:10:50+00:00,Successful authentication,192.0.2.11,Accepted,publickey
+116,2026-12-15T09:11:00+00:00,Successful authentication,192.0.2.12,Accepted,password
+117,2026-12-15T09:11:10+00:00,Successful authentication,192.0.2.13,Accepted,publickey
+118,2026-12-15T09:11:20+00:00,Successful authentication,192.0.2.14,Accepted,password
+119,2026-12-15T09:11:30+00:00,Successful authentication,192.0.2.15,Accepted,publickey
+120,2026-12-15T09:11:40+00:00,Successful authentication,192.0.2.16,Accepted,password
+121,2026-12-15T09:11:50+00:00,Successful authentication,192.0.2.17,Accepted,publickey
+122,2026-12-15T09:12:00+00:00,Successful authentication,192.0.2.10,Accepted,password
+123,2026-12-15T09:12:10+00:00,Successful authentication,192.0.2.11,Accepted,publickey
+124,2026-12-15T09:12:20+00:00,Successful authentication,192.0.2.12,Accepted,password
+125,2026-12-15T09:12:30+00:00,Successful authentication,192.0.2.13,Accepted,publickey
+126,2026-12-15T09:12:40+00:00,Successful authentication,192.0.2.14,Accepted,password
+127,2026-12-15T09:12:50+00:00,Successful authentication,192.0.2.15,Accepted,publickey
+128,2026-12-15T09:13:00+00:00,Successful authentication,192.0.2.16,Accepted,password
+129,2026-12-15T09:13:10+00:00,Successful authentication,192.0.2.17,Accepted,publickey
